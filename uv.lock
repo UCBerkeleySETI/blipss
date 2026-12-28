@@ -1888,7 +1888,7 @@ wheels = [
 
 [[package]]
 name = "riptide-ffa"
-version = "0.2.7"
+version = "0.3.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "astropy" },
@@ -1899,7 +1899,7 @@ dependencies = [
     { name = "pyyaml" },
     { name = "threadpoolctl" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/01/6b/322c45bd328ee8fb15cececcf763ec9d445bd79dad3f6ffbcc78a0860eb8/riptide_ffa-0.2.7.tar.gz", hash = "sha256:65e44c710fa608fa2071f31a01ff133d70efa480ed8e0b1b8858d76a7945bb9f", size = 686765, upload-time = "2026-09-20T16:19:55.327Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/3a/91/694ff90edf7250591b73093ff1978466e07111c9026dca3baf20d1c95cca/riptide_ffa-0.3.1.tar.gz", hash = "sha256:e575bd8bea13ff2f7a0aacb6f574e52261e158d6f952ce9b5435220506ea90cb", size = 694890, upload-time = "2026-12-24T09:28:11.697Z" }
 
 [[package]]
 name = "ruff"
